@@ -1,0 +1,6 @@
+{
+  "name": "KasRapi Multi-Agent Bookkeeping & Reconciliation",
+  "description": "Aplikasi web pembukuan dan rekonsiliasi keuangan berbasis 4 Agen AI untuk UMKM, yayasan, dan bendahara.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
